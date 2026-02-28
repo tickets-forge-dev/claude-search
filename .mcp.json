@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "search": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["C:/Users/barid/Documents/Github/Claude-Search/dist/index.js", "mcp"]
+    }
+  }
+}
