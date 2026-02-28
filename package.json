@@ -1,5 +1,5 @@
 {
-  "name": "@anthropic-forge/claude-search",
+  "name": "claude-search",
   "version": "1.0.0",
   "description": "MCP server to search Claude Code sessions",
   "type": "module",
@@ -14,7 +14,10 @@
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
-    "prepublishOnly": "npm run build"
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build",
+    "postinstall": "node dist/index.js setup"
   },
   "keywords": [
     "claude",
@@ -30,9 +33,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/anthropic-forge/claude-search.git"
+    "url": "https://github.com/tickets-forge-dev/claude-search.git"
   },
-  "homepage": "https://github.com/anthropic-forge/claude-search#readme",
+  "homepage": "https://github.com/tickets-forge-dev/claude-search#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.26.0",
     "commander": "^12.1.0"
@@ -41,6 +44,7 @@
     "@types/node": "^20.17.0",
     "tsup": "^8.3.5",
     "tsx": "^4.21.0",
-    "typescript": "^5.6.3"
+    "typescript": "^5.6.3",
+    "vitest": "^4.0.18"
   }
 }

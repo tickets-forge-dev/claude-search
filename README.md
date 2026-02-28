@@ -9,7 +9,7 @@ Works on Windows, macOS, and Linux.
 ### From npm
 
 ```bash
-npm install -g @anthropic-forge/claude-search
+npm install -g claude-search
 ```
 
 Then register the MCP server and slash commands:
@@ -24,14 +24,14 @@ Restart Claude Code to pick up the changes.
 ### With npx (no install)
 
 ```bash
-npx @anthropic-forge/claude-search install ~/.claude
-npx @anthropic-forge/claude-search install-plugin
+npx claude-search install ~/.claude
+npx claude-search install-plugin
 ```
 
 ### From source
 
 ```bash
-git clone https://github.com/anthropic-forge/claude-search.git
+git clone https://github.com/tickets-forge-dev/claude-search.git
 cd claude-search
 npm install
 npm run build
