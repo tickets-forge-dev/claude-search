@@ -1,0 +1,25 @@
+{
+  "name": "@anthropic-forge/claude-search",
+  "version": "1.0.0",
+  "description": "MCP server to search Claude Code sessions",
+  "type": "module",
+  "bin": {
+    "claude-search": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "keywords": ["claude", "mcp", "search", "claude-code"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.6.3"
+  }
+}
